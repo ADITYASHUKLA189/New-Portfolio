@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="main-wrapper">
+      <img class="image-gradient" src="gradient.png" alt="gradient" />
+      <div class="layer-blur"></div>
+
+      <div class="container" id="about">
+        <header>
+          <h1 data-aos="fade-down" data-aos-duration="1500" class="logo">
+            Aditya Shukla
+          </h1>
+          <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+          <nav class="nav-links" id="navLinks">
+            <a href="#about" data-aos="fade-down" data-aos-duration="2000"
+              >About</a
+            >
+            <a href="#project" data-aos="fade-down" data-aos-duration="2500"
+              >Projects</a
+            >
+            <a href="#skills" data-aos="fade-down" data-aos-duration="3000"
+              >Skills</a
+            >
+            <a href="#services" data-aos="fade-down" data-aos-duration="3000"
+              >Services</a
+            >
+            <a href="#contact" data-aos="fade-down" data-aos-duration="3500"
+              >Contact</a
+            >
+          </nav>
+        </header>
+
+        <main class="banner">
+          <div class="content content-banner">
+            <div
+              data-aos="fade-zoom-in"
+              data-aos-easing="ease-in-back"
+              data-aos-delay="300"
+              data-aos-offset="0"
+              data-aos-duration="1000"
+              class="tag-box"
+            >
+              <div class="tag">About Me &Delta;</div>
+            </div>
+
+            <h1
+              data-aos="fade-zoom-in"
+              data-aos-easing="ease-in-back"
+              data-aos-delay="300"
+              data-aos-offset="0"
+              data-aos-duration="1500"
+              style="width: 700px; font: size 6px"
+            >
+              Aspiring software engineer
+            </h1>
+
+            <p
+              data-aos="fade-zoom-in"
+              data-aos-easing="ease-in-back"
+              data-aos-delay="300"
+              data-aos-offset="0"
+              data-aos-duration="2000"
+              class="description"
+            >
+              I blend technology, art, and empathy to design interfaces that
+              surprise and delight.<br />
+              My work is driven by curiosity and a passion for next-gen user
+              experiences.
+            </p>
+          </div>
+
+          <div class="threed-view">
+            <spline-viewer
+              data-aos="fade-zoom-in"
+              data-aos-easing="ease-in-back"
+              data-aos-delay="300"
+              data-aos-offset="0"
+              data-aos-duration="1500"
+              class="robot-3d"
+              url="https://prod.spline.design/IpPvsPR4infdT2mz/scene.splinecode"
+            >
+            </spline-viewer>
+          </div>
+        </main>
+      </div>
+
+      <div class="projects" id="project">
+        <div class="content">
+          <div
+            data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0"
+            data-aos-duration="1000"
+            class="tag-box"
+          >
+            <div class="tag">Projects &Delta;</div>
+          </div>
+
+          <div class="grid-container">
+            <div class="card">
+              <img
+                src="WhatsApp Image 2025-07-29 at 23.37.34_2da35a6a.jpg"
+                alt=""
+              />
+              <h2>Project One</h2>
+              <p>
+                Immersive Ecommerce Website for real-time data visualization
+                Built with Bootstrap, HTML, and CSS to deliver a clean,
+                responsive shopping experience. Features dynamic product
+              </p>
+              <a
+                href="https://adityashukla189.github.io/e-commerce-project/"
+                style="color: white"
+                >View on GitHub</a
+              >
+            </div>
+            <div class="card">
+              <img src="image1.png" alt="" />
+              <h2>Project Two</h2>
+              <p>
+                Immersive 3D Portfolio for real-time data visualization Enhanced
+                with an interactive Spline-powered 3D model that dynamically
+                traces cursor movements..
+              </p>
+              <a href="#" style="color: white">View on GitHub</a>
+            </div>
+            <div class="card">
+              <img src="image2.png" alt="" />
+              <h2>Project Three</h2>
+              <p>
+                Weather App with OpenWeather API Fetches real-time weather data
+                using fast and reliable API requests. Displays temperature,
+                humidity, and conditions with an intuitive UI..
+              </p>
+              <a
+                href="https://adityashukla189.github.io/weather-app/"
+                style="color: white"
+                >View on GitHub</a
+              >
+            </div>
+            <div class="card">
+              <img src="image3.png" alt="" />
+              <h2>Project Four</h2>
+              <p>
+                Immersive Simon Says Game for real-time A fast-paced memory
+                challenge powered by dynamic JavaScript logic. Features
+                real-time pattern generation and instant visual feedback. .
+              </p>
+              <a
+                href="https://adityashukla189.github.io/simon-says-game/"
+                style="color: white"
+                >View on GitHub</a
+              >
+            </div>
+            <div class="card">
+              <img
+                src="https://imgs.search.brave.com/znD2oBCKeP-vq8Bogbe70Yq9ualjKxWSw-kjlP6r9o0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vcGljanVt/Ym8uY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy9zaWxob3VldHRl/LW9mLXlvdW5nLWJs/b25kZS13aXRoLXNo/b3J0LWhhaXItb24t/b3JhbmdlLWJhY2tn/cm91bmQtZnJlZS1p/bWFnZS5qcGVnP2g9/ODAwJnF1YWxpdHk9/ODA"
+                alt=""
+              />
+              <h2>Project five</h2>
+              <p> Airbnb Coming soon...</p>
+              <a
+                href="https://adityashukla189.github.io/simon-says-game/"
+                style="color: white"
+                >View on GitHub</a
+              >
+            </div>
+            <div class="card">
+              <img
+                src="https://imgs.search.brave.com/znD2oBCKeP-vq8Bogbe70Yq9ualjKxWSw-kjlP6r9o0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vcGljanVt/Ym8uY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy9zaWxob3VldHRl/LW9mLXlvdW5nLWJs/b25kZS13aXRoLXNo/b3J0LWhhaXItb24t/b3JhbmdlLWJhY2tn/cm91bmQtZnJlZS1p/bWFnZS5qcGVnP2g9/ODAwJnF1YWxpdHk9/ODA"
+                alt=""
+              />
+              <h2>Project six</h2>
+              <p>Coming soon...</p>
+              <a
+                href="https://adityashukla189.github.io/simon-says-game/"
+                style="color: white"
+                >View on GitHub</a
+              >
+            </div>
+          </div>
+           
+        </div>
+      </div>
+
+      <div class="skills" id="skills">
+        <div class="content">
+          <div
+            data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0"
+            data-aos-duration="1000"
+            class="tag-box"
+          >
+            <div class="tag">Skills &Delta;</div>
+          </div>
+
+          <div class="grid-container">
+            <div class="card">
+              <h2>Full Stack Development</h2>
+              <p>
+                Expert in HTML,Mongodb,react, CSS, nodejs, and JavaScript,
+                crafting responsive, high-performance websites.
+              </p>
+              <div class="image">
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                  class="icon"
+                  alt="HTML"
+                />
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                  class="icon"
+                  alt="JS"
+                />
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"
+                  class="icon"
+                  alt="Angular"
+                />
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"
+                  class="icon"
+                  alt="Vue"
+                />
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                  class="icon"
+                  alt="React"
+                />
+              </div>
+            </div>
+            <div class="card">
+              <h2>Competitive Programming</h2>
+              <p>
+                Sharpening logic and problem-solving with data structures,
+                algorithms. I specialize in optimizing code under time pressure.
+              </p>
+              <div class="image">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png"
+                  class="icon"
+                  alt="LeetCode"
+                />
+                <img
+                  src="https://sta.codeforces.com/s/61100/images/codeforces-logo-with-telegram.png"
+                  class="icon"
+                  alt="Codeforces"
+                />
+                <img
+                  src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png"
+                  class="icon"
+                  alt="C++"
+                />
+              </div>
+            </div>
+          </div>
+                     
+        </div>
+      </div>
+
+      <div class="services" id="services">
+        <div class="content">
+          <div
+            data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0"
+            data-aos-duration="1000"
+            class="tag-box"
+          >
+            <div class="tag">Services &Delta;</div>
+          </div>
+
+          <section class="services-container">
+            <div class="service-box">
+              <h2>Full Stack Development Services</h2>
+
+              <h3 class="sub-service">Web & Mobile Application Development</h3>
+              <p>
+                Build full-featured web apps, dashboards, B2B/B2C portals, and
+                cross-platform mobile apps using React, Node.js
+                (MERN/MEAN/etc.), MongoDB, Express, Angular/Vue, and
+                JavaScript/TypeScript.
+              </p>
+
+              <h3 class="sub-service">Custom Software Development</h3>
+              <p>
+                Design bespoke software tailored to unique business
+                processes—like ERP systems, internal tools, analytics
+                dashboards, or content platforms.
+              </p>
+
+              <h3 class="sub-service">Frontend & Backend Engineering</h3>
+              <p>
+                Deliver intuitive, responsive UI/UX front ends, and pair them
+                with secure, performant server-side logic (APIs, business logic,
+                user interface frameworks).
+              </p>
+
+              <h3 class="sub-service">Database Design & Management</h3>
+              <p>
+                Plan, implement, optimize, and migrate scalable database systems
+                using NoSQL (MongoDB) or SQL (MySQL, PostgreSQL).
+              </p>
+
+              <h3 class="sub-service">DevOps CI/CD & Cloud Deployment</h3>
+              <p>
+                Automate testing and deployment pipelines using Docker, Jenkins,
+                AWS/Azure/GCP, and CI/CD tools for seamless production delivery.
+              </p>
+            </div>
+
+            <div class="service-box">
+              <h2>Competitive Programming / Coding & Logic Services</h2>
+
+              <h3 class="sub-service">Problem Solving & Algorithm Design</h3>
+              <p>
+                Help learners level up by organizing regular competitive
+                problem-solving sessions or one-on-one mentorship.
+              </p>
+
+              <h3 class="sub-service">Code Reviews & Feedback</h3>
+              <p>
+                Provide detailed evaluations of solutions submitted on platforms
+                like CodeChef, LeetCode, or HackerRank. You can explain
+                optimizations, logic errors, and performance improvements.
+              </p>
+
+              <h3 class="sub-service">Mock Coding Contests & Timed Practice</h3>
+              <p>
+                Simulate timed contests (similar to CodeChef or LeetCode weekly
+                challenges) to help users prepare for coding rounds or rapid
+                hikes in performance.
+              </p>
+
+              <h3 class="sub-service">Interview & Technical Prep Coaching</h3>
+              <p>
+                Conduct mock interviews with real-time problem-solving and
+                feedback loops. Ideal for candidates preparing for tech
+                interview rounds.
+              </p>
+
+              <h3 class="sub-service">Content Creation</h3>
+              <p>
+                Develop blog posts, tutorials, or video walkthroughs explaining
+                non-trivial problems, algorithmic patterns, and approach
+                reasoning.
+              </p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="contact" id="contact">
+        <div class="content">
+          <div
+            data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0"
+            data-aos-duration="1000"
+            class="tag-box"
+          >
+            <div class="tag">Contact &Delta;</div>
+          </div>
+
+          <div class="grid-container">
+            <div class="card" id="card1">
+              <h2>Write us</h2>
+              <form class="contact-form">
+                <input type="text" name="name" placeholder="Name" required />
+                <input type="email" name="email" placeholder="Email" required />
+                <input
+                  type="text"
+                  name="subject"
+                  placeholder="Subject"
+                  required
+                />
+                <textarea
+                  name="message"
+                  placeholder="Message"
+                  rows="5"
+                  required
+                ></textarea>
+                <button type="submit">Send Message</button>
+              </form>
+            </div>
+
+            <div class="card" id="card2">
+              <h2>Contact Information</h2>
+              <p>I am open for any suggestion or collaboration for projects.</p>
+              <section class="contact-list">
+                <div class="contact-item">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <div class="contact-text">
+                    <h4>Address</h4>
+                    <p>
+                      IIIT bhubaneswar<br />
+                      Gothapatna, Bhubaneswar,odisha
+                    </p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fa-solid fa-phone"></i>
+                  <div class="contact-text">
+                    <h4>Phone</h4>
+                    <p>+91 7303605613</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fa-solid fa-envelope"></i>
+                  <div class="contact-text">
+                    <h4>Email</h4>
+                    <p>shukladitya22@gmail.com</p>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <i class="fa-solid fa-globe"></i>
+                  <div class="contact-text">
+                    <h4>Website</h4>
+                    <p>shuklaji.com</p>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init(); // Initialize AOS to enable animations
+    </script>
+    <script src="app.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/@splinetool/viewer@1.10.32/build/spline-viewer.js"
+    ></script>
+  </body>
+</html>
